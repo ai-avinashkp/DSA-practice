@@ -5,7 +5,7 @@ Spend 60–90 minutes a day. Trace one example by hand, write a correct baseline
 | Day | Focus | Practice |
 | --- | --- | --- |
 | 1 | Python lists, Big-O, hash lookup | Two Sum |
-| 2 | Sets and frequency dictionaries | Contains Duplicate, Valid Anagram |
+| [2](day2/README.md) | Sets and frequency dictionaries | Contains Duplicate, Valid Anagram |
 | 3 | Two pointers | Valid Palindrome, Two Sum II |
 | 4 | Fixed and variable sliding windows | Maximum Average Subarray, Longest Substring Without Repeating Characters |
 | 5 | Prefix sums | Range Sum Query, Subarray Sum Equals K |
